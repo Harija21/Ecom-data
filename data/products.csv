@@ -1,0 +1,101 @@
+product_id,category_id,product_name,sku,price,stock
+1,9,Compact Office Supplies Item 1,SKU00001,385.46,174
+2,2,Compact Home & Garden Item 2,SKU00002,220.21,232
+3,1,Compact Electronics Item 3,SKU00003,486.08,390
+4,3,Wireless Clothing Item 4,SKU00004,456.75,445
+5,5,Wireless Beauty Item 5,SKU00005,306.44,78
+6,6,Smart Automotive Item 6,SKU00006,271.99,398
+7,9,Premium Office Supplies Item 7,SKU00007,301.48,250
+8,1,Eco Electronics Item 8,SKU00008,464.9,449
+9,5,Deluxe Beauty Item 9,SKU00009,33.67,449
+10,10,Eco Pet Supplies Item 10,SKU00010,47.4,248
+11,2,Wireless Home & Garden Item 11,SKU00011,384.09,65
+12,8,Wireless Books Item 12,SKU00012,86.74,270
+13,10,Classic Pet Supplies Item 13,SKU00013,482.36,475
+14,9,Deluxe Office Supplies Item 14,SKU00014,357.91,204
+15,6,Modern Automotive Item 15,SKU00015,450.31,231
+16,2,Deluxe Home & Garden Item 16,SKU00016,116.23,173
+17,1,Portable Electronics Item 17,SKU00017,279.19,301
+18,4,Premium Sports & Outdoors Item 18,SKU00018,40.14,323
+19,1,Deluxe Electronics Item 19,SKU00019,38.36,16
+20,6,Eco Automotive Item 20,SKU00020,259.51,142
+21,8,Deluxe Books Item 21,SKU00021,271.92,370
+22,10,Portable Pet Supplies Item 22,SKU00022,238.97,401
+23,8,Classic Books Item 23,SKU00023,99.25,49
+24,7,Advanced Toys Item 24,SKU00024,214.67,239
+25,1,Eco Electronics Item 25,SKU00025,35.0,372
+26,6,Eco Automotive Item 26,SKU00026,128.08,97
+27,9,Modern Office Supplies Item 27,SKU00027,74.39,93
+28,5,Modern Beauty Item 28,SKU00028,128.65,472
+29,2,Modern Home & Garden Item 29,SKU00029,404.97,438
+30,9,Eco Office Supplies Item 30,SKU00030,30.04,276
+31,1,Eco Electronics Item 31,SKU00031,463.55,434
+32,4,Smart Sports & Outdoors Item 32,SKU00032,206.17,246
+33,4,Classic Sports & Outdoors Item 33,SKU00033,451.71,84
+34,7,Premium Toys Item 34,SKU00034,492.73,135
+35,8,Compact Books Item 35,SKU00035,214.39,490
+36,9,Modern Office Supplies Item 36,SKU00036,81.62,151
+37,4,Premium Sports & Outdoors Item 37,SKU00037,291.69,277
+38,1,Advanced Electronics Item 38,SKU00038,33.3,299
+39,8,Wireless Books Item 39,SKU00039,460.1,271
+40,3,Premium Clothing Item 40,SKU00040,480.59,41
+41,3,Eco Clothing Item 41,SKU00041,299.54,345
+42,4,Classic Sports & Outdoors Item 42,SKU00042,64.34,455
+43,10,Deluxe Pet Supplies Item 43,SKU00043,291.56,20
+44,10,Eco Pet Supplies Item 44,SKU00044,212.52,298
+45,10,Wireless Pet Supplies Item 45,SKU00045,161.6,133
+46,4,Advanced Sports & Outdoors Item 46,SKU00046,123.15,202
+47,3,Compact Clothing Item 47,SKU00047,231.33,475
+48,2,Premium Home & Garden Item 48,SKU00048,231.85,288
+49,2,Eco Home & Garden Item 49,SKU00049,271.13,259
+50,5,Smart Beauty Item 50,SKU00050,466.96,451
+51,2,Deluxe Home & Garden Item 51,SKU00051,187.92,80
+52,8,Wireless Books Item 52,SKU00052,353.25,313
+53,9,Premium Office Supplies Item 53,SKU00053,335.59,283
+54,5,Eco Beauty Item 54,SKU00054,469.77,68
+55,5,Eco Beauty Item 55,SKU00055,445.41,380
+56,9,Smart Office Supplies Item 56,SKU00056,139.81,309
+57,4,Advanced Sports & Outdoors Item 57,SKU00057,105.78,324
+58,5,Wireless Beauty Item 58,SKU00058,246.82,463
+59,1,Eco Electronics Item 59,SKU00059,318.97,424
+60,5,Premium Beauty Item 60,SKU00060,6.76,394
+61,3,Compact Clothing Item 61,SKU00061,84.98,226
+62,9,Classic Office Supplies Item 62,SKU00062,282.65,57
+63,2,Smart Home & Garden Item 63,SKU00063,275.07,427
+64,6,Portable Automotive Item 64,SKU00064,278.5,220
+65,3,Premium Clothing Item 65,SKU00065,157.59,460
+66,1,Advanced Electronics Item 66,SKU00066,108.99,127
+67,2,Advanced Home & Garden Item 67,SKU00067,391.16,452
+68,7,Portable Toys Item 68,SKU00068,375.99,473
+69,4,Smart Sports & Outdoors Item 69,SKU00069,488.22,415
+70,3,Classic Clothing Item 70,SKU00070,17.27,377
+71,6,Classic Automotive Item 71,SKU00071,402.11,442
+72,4,Compact Sports & Outdoors Item 72,SKU00072,83.8,359
+73,2,Classic Home & Garden Item 73,SKU00073,436.72,439
+74,8,Deluxe Books Item 74,SKU00074,103.79,470
+75,8,Advanced Books Item 75,SKU00075,156.07,407
+76,4,Deluxe Sports & Outdoors Item 76,SKU00076,16.71,98
+77,7,Advanced Toys Item 77,SKU00077,142.91,35
+78,5,Advanced Beauty Item 78,SKU00078,322.53,204
+79,9,Advanced Office Supplies Item 79,SKU00079,469.92,59
+80,5,Smart Beauty Item 80,SKU00080,292.39,135
+81,1,Eco Electronics Item 81,SKU00081,300.3,176
+82,6,Classic Automotive Item 82,SKU00082,305.07,261
+83,2,Classic Home & Garden Item 83,SKU00083,450.25,97
+84,5,Premium Beauty Item 84,SKU00084,355.85,0
+85,9,Wireless Office Supplies Item 85,SKU00085,344.99,481
+86,4,Advanced Sports & Outdoors Item 86,SKU00086,218.49,485
+87,6,Portable Automotive Item 87,SKU00087,160.39,434
+88,2,Compact Home & Garden Item 88,SKU00088,256.03,341
+89,7,Advanced Toys Item 89,SKU00089,204.19,151
+90,9,Smart Office Supplies Item 90,SKU00090,99.96,340
+91,7,Smart Toys Item 91,SKU00091,309.68,154
+92,7,Wireless Toys Item 92,SKU00092,417.69,155
+93,5,Deluxe Beauty Item 93,SKU00093,217.79,296
+94,10,Advanced Pet Supplies Item 94,SKU00094,235.17,226
+95,4,Wireless Sports & Outdoors Item 95,SKU00095,239.23,461
+96,3,Eco Clothing Item 96,SKU00096,145.47,339
+97,10,Advanced Pet Supplies Item 97,SKU00097,51.23,487
+98,4,Compact Sports & Outdoors Item 98,SKU00098,116.2,101
+99,3,Premium Clothing Item 99,SKU00099,27.88,243
+100,10,Eco Pet Supplies Item 100,SKU00100,230.43,453
